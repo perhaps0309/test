@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sword Factory: Beyond – Enchant Wiki</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="page-header">
+    <h1>Sword Factory: Beyond – Enchant Wiki</h1>
+    <p>Filter and sort enchants by rarity, effect, and tags.</p>
+  </header>
+
+  <main class="page-main">
+    <section class="controls">
+      <div class="control-group">
+        <label for="searchInput">Search (name / effect):</label>
+        <input id="searchInput" type="text" placeholder="e.g. Fortune, value, luck..." />
+      </div>
+
+      <div class="control-group">
+        <label for="rarityFilter">Rarity:</label>
+        <select id="rarityFilter">
+          <option value="all">All</option>
+          <option>Common</option>
+          <option>Uncommon</option>
+          <option>Rare</option>
+          <option>Epic</option>
+          <option>Legendary</option>
+          <option>Mythic</option>
+          <option>Exotic</option>
+          <option>Ancient</option>
+          <option>Secret</option>
+        </select>
+      </div>
+
+      <div class="control-group tags-group">
+        <span>Effect tags:</span>
+        <div class="tag-checkboxes">
+          <label><input type="checkbox" class="tag-filter" value="value" /> Value</label>
+          <label><input type="checkbox" class="tag-filter" value="exp" /> EXP</label>
+          <label><input type="checkbox" class="tag-filter" value="damage" /> Damage</label>
+          <label><input type="checkbox" class="tag-filter" value="hp" /> HP</label>
+          <label><input type="checkbox" class="tag-filter" value="defense" /> Defense</label>
+          <label><input type="checkbox" class="tag-filter" value="attack-speed" /> Atk Speed</label>
+          <label><input type="checkbox" class="tag-filter" value="ascender-luck" /> Ascender Luck</label>
+          <label><input type="checkbox" class="tag-filter" value="monster-luck" /> Monster Luck</label>
+          <label><input type="checkbox" class="tag-filter" value="loot-quality" /> Loot Quality</label>
+          <label><input type="checkbox" class="tag-filter" value="gems" /> Gems</label>
+          <label><input type="checkbox" class="tag-filter" value="shards" /> Shards</label>
+          <label><input type="checkbox" class="tag-filter" value="ascender-speed" /> Ascender Speed</label>
+          <label><input type="checkbox" class="tag-filter" value="heal-on-kill" /> Heal/Kill</label>
+          <label><input type="checkbox" class="tag-filter" value="damage-scaling" /> DMG per Kill</label>
+          <label><input type="checkbox" class="tag-filter" value="value-scaling" /> Value per Kill</label>
+          <label><input type="checkbox" class="tag-filter" value="reflect" /> Thorns</label>
+          <label><input type="checkbox" class="tag-filter" value="ascender-rolls" /> Ascender Rolls</label>
+        </div>
+      </div>
+
+      <button id="clearFiltersBtn" class="clear-btn">Clear filters</button>
+    </section>
+
+    <section class="table-section">
+      <table id="enchantTable">
+        <thead>
+          <tr>
+            <th data-sort="name">Name ▲▼</th>
+            <th data-sort="rarity">Rarity ▲▼</th>
+            <th data-sort="effect">Effect ▲▼</th>
+            <th>Per Level</th>
+            <th>Total @ Lv15</th>
+            <th data-sort="tags">Tags ▲▼</th>
+          </tr>
+        </thead>
+        <tbody id="enchantTableBody">
+          <!-- Filled by script.js -->
+        </tbody>
+      </table>
+      <p id="rowCount" class="row-count"></p>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>Not affiliated with Roblox or Sword Factory: Beyond. Fan-made reference.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
